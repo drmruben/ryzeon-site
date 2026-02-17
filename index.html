@@ -1,1 +1,345 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ryzeon Douro | Boutique Countryside Hotel in Portugal</title>
+    <meta
+      name="description"
+      content="Ryzeon Douro is a boutique countryside hotel in Portugal's Douro Valley, crafted for romantic escapes, slow luxury, and intimate nature-led stays."
+    />
+    <meta
+      name="keywords"
+      content="Douro hotel, boutique hotel Portugal, romantic escape, countryside retreat, Ryzeon Douro"
+    />
+    <meta name="author" content="Ryzeon Portugal Lda" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ryzeon Douro | Boutique Countryside Hotel in Portugal" />
+    <meta
+      property="og:description"
+      content="A refined, intimate retreat in the Douro Valley for couples seeking calm, nature, and understated luxury."
+    />
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80"
+    />
+    <meta property="og:url" content="https://ryzeon.pt" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ryzeon Douro | Boutique Countryside Hotel in Portugal" />
+    <meta
+      name="twitter:description"
+      content="Slow luxury in the Douro Valley: intimate stays, vineyards, river trails, and timeless design."
+    />
+    <meta
+      name="twitter:image"
+      content="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80"
+    />
 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              stone: {
+                25: '#f9f7f3',
+                50: '#f4f1eb',
+                100: '#e8e1d6',
+                700: '#625b51',
+                800: '#433f39',
+                900: '#292724',
+              },
+              sage: {
+                100: '#dce3d9',
+                300: '#aebca6',
+                500: '#6f8267',
+              },
+            },
+            fontFamily: {
+              sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+              serif: ['Playfair Display', 'ui-serif', 'Georgia', 'serif'],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-stone-25 font-sans text-stone-800 selection:bg-sage-300/50">
+    <header class="relative min-h-screen">
+      <div class="absolute inset-0">
+        <img
+          src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1920&q=80"
+          alt="Golden light over vineyards in Douro Valley"
+          class="h-full w-full object-cover"
+        />
+        <div class="absolute inset-0 bg-gradient-to-b from-black/50 via-black/35 to-black/60"></div>
+      </div>
+
+      <nav class="fixed inset-x-0 top-0 z-50 border-b border-white/20 bg-black/25 backdrop-blur-md">
+        <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 md:px-8">
+          <a href="#home" class="text-lg font-medium tracking-wide text-white">Ryzeon Douro</a>
+
+          <button
+            id="menu-toggle"
+            class="inline-flex items-center justify-center rounded-md border border-white/40 px-3 py-2 text-sm text-white md:hidden"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Toggle menu"
+          >
+            Menu
+          </button>
+
+          <ul class="hidden items-center gap-8 text-sm text-white/90 md:flex">
+            <li><a href="#about" class="transition hover:text-white">About</a></li>
+            <li><a href="#rooms" class="transition hover:text-white">Rooms</a></li>
+            <li><a href="#experiences" class="transition hover:text-white">Experiences</a></li>
+            <li><a href="#gallery" class="transition hover:text-white">Gallery</a></li>
+            <li><a href="#contact" class="transition hover:text-white">Contact</a></li>
+          </ul>
+
+          <a
+            href="#contact"
+            class="hidden rounded-full border border-white/50 px-5 py-2 text-sm font-medium text-white transition hover:bg-white hover:text-stone-900 md:inline-flex"
+            >Check Availability</a
+          >
+        </div>
+
+        <div id="mobile-menu" class="hidden border-t border-white/20 bg-black/40 px-5 py-4 md:hidden">
+          <ul class="space-y-4 text-sm text-white/90">
+            <li><a href="#about" class="mobile-link block">About</a></li>
+            <li><a href="#rooms" class="mobile-link block">Rooms</a></li>
+            <li><a href="#experiences" class="mobile-link block">Experiences</a></li>
+            <li><a href="#gallery" class="mobile-link block">Gallery</a></li>
+            <li><a href="#contact" class="mobile-link block">Contact</a></li>
+            <li>
+              <a
+                href="#contact"
+                class="mobile-link mt-3 inline-flex rounded-full border border-white/50 px-5 py-2 text-sm font-medium text-white"
+                >Check Availability</a
+              >
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <section
+        id="home"
+        class="relative mx-auto flex min-h-screen w-full max-w-7xl items-center px-5 pb-16 pt-36 md:px-8"
+      >
+        <div class="max-w-3xl text-white">
+          <p class="mb-5 text-xs uppercase tracking-[0.32em] text-white/75">Boutique Countryside Hotel · Douro Valley</p>
+          <h1 class="font-serif text-4xl leading-tight md:text-6xl">
+            Quiet luxury, written in vineyards, river light, and timeless design.
+          </h1>
+          <p class="mt-6 max-w-2xl text-base leading-relaxed text-white/85 md:text-lg">
+            Ryzeon Douro is an intimate retreat for couples seeking stillness, authenticity, and romantic escapes between Porto and the valley.
+          </p>
+          <div class="mt-9 flex flex-wrap gap-4">
+            <a
+              href="#contact"
+              class="rounded-full bg-sage-500 px-6 py-3 text-sm font-medium text-white transition hover:bg-sage-500/90"
+              >Check Availability</a
+            >
+            <a
+              href="#rooms"
+              class="rounded-full border border-white/60 px-6 py-3 text-sm font-medium text-white transition hover:bg-white hover:text-stone-900"
+              >Discover Rooms</a
+            >
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section id="about" class="mx-auto max-w-7xl px-5 py-20 md:px-8 md:py-24">
+        <div class="grid gap-12 md:grid-cols-2 md:items-start">
+          <div>
+            <p class="text-xs uppercase tracking-[0.3em] text-stone-700">About Ryzeon</p>
+            <h2 class="mt-4 font-serif text-3xl leading-tight text-stone-900 md:text-5xl">
+              A boutique countryside retreat shaped by Douro's pace.
+            </h2>
+          </div>
+          <p class="text-base leading-relaxed text-stone-700 md:text-lg">
+            Set in Portugal's iconic wine region, Ryzeon Douro blends intimate hospitality, contemporary restraint, and nature-led living. Here, sunsets soften the hills, mornings open to birdsong, and every detail celebrates authenticity—from local materials and warm textures to the quiet rhythm of vineyard life.
+          </p>
+        </div>
+        <div class="mt-12 grid gap-5 sm:grid-cols-3">
+          <article class="rounded-2xl border border-stone-100 bg-stone-50 p-6">
+            <h3 class="font-serif text-xl text-stone-900">Location</h3>
+            <p class="mt-2 text-sm leading-relaxed text-stone-700">Porto / Douro Valley, Portugal, surrounded by terraced vineyards and river viewpoints.</p>
+          </article>
+          <article class="rounded-2xl border border-stone-100 bg-stone-50 p-6">
+            <h3 class="font-serif text-xl text-stone-900">Experience</h3>
+            <p class="mt-2 text-sm leading-relaxed text-stone-700">Curated for couples: slow mornings, long dinners, and private moments in nature.</p>
+          </article>
+          <article class="rounded-2xl border border-stone-100 bg-stone-50 p-6">
+            <h3 class="font-serif text-xl text-stone-900">Concept</h3>
+            <p class="mt-2 text-sm leading-relaxed text-stone-700">Understated elegance, warm service, and thoughtful design rooted in local character.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="rooms" class="bg-stone-50 py-20 md:py-24">
+        <div class="mx-auto max-w-7xl px-5 md:px-8">
+          <p class="text-xs uppercase tracking-[0.3em] text-stone-700">Rooms</p>
+          <h2 class="mt-4 font-serif text-3xl text-stone-900 md:text-5xl">Private spaces for romantic stillness.</h2>
+          <div class="mt-12 grid gap-6 md:grid-cols-3">
+            <article class="group overflow-hidden rounded-2xl border border-stone-100 bg-white">
+              <img
+                src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80"
+                alt="Garden Room with natural textures"
+                class="h-64 w-full object-cover transition duration-500 group-hover:scale-105"
+              />
+              <div class="p-6">
+                <h3 class="font-serif text-2xl text-stone-900">Garden Room</h3>
+                <p class="mt-2 text-sm leading-relaxed text-stone-700">Soft tones, terrace greenery, and a serene atmosphere for slow mornings together.</p>
+              </div>
+            </article>
+            <article class="group overflow-hidden rounded-2xl border border-stone-100 bg-white">
+              <img
+                src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=80"
+                alt="Valley Suite overlooking Douro hills"
+                class="h-64 w-full object-cover transition duration-500 group-hover:scale-105"
+              />
+              <div class="p-6">
+                <h3 class="font-serif text-2xl text-stone-900">Valley Suite</h3>
+                <p class="mt-2 text-sm leading-relaxed text-stone-700">Expansive views, intimate lounging, and sunset light across the Douro slopes.</p>
+              </div>
+            </article>
+            <article class="group overflow-hidden rounded-2xl border border-stone-100 bg-white">
+              <img
+                src="https://images.unsplash.com/photo-1470246973918-29a93221c455?auto=format&fit=crop&w=900&q=80"
+                alt="Glamping Cabin surrounded by nature"
+                class="h-64 w-full object-cover transition duration-500 group-hover:scale-105"
+              />
+              <div class="p-6">
+                <h3 class="font-serif text-2xl text-stone-900">Glamping Cabin</h3>
+                <p class="mt-2 text-sm leading-relaxed text-stone-700">A refined cabin escape where design and landscape meet in complete privacy.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="experiences" class="mx-auto max-w-7xl px-5 py-20 md:px-8 md:py-24">
+        <p class="text-xs uppercase tracking-[0.3em] text-stone-700">Experiences</p>
+        <h2 class="mt-4 font-serif text-3xl text-stone-900 md:text-5xl">The Douro, quietly discovered.</h2>
+        <div class="mt-12 grid gap-6 md:grid-cols-3">
+          <article class="rounded-2xl border border-stone-100 bg-white p-7">
+            <h3 class="font-serif text-2xl text-stone-900">Wine & Vineyards</h3>
+            <p class="mt-3 text-sm leading-relaxed text-stone-700">Private tastings, small estates, and vineyard walks guided by local heritage.</p>
+          </article>
+          <article class="rounded-2xl border border-stone-100 bg-white p-7">
+            <h3 class="font-serif text-2xl text-stone-900">River & Scenic Trails</h3>
+            <p class="mt-3 text-sm leading-relaxed text-stone-700">Gentle boat moments and panoramic routes shaped by river bends and terraces.</p>
+          </article>
+          <article class="rounded-2xl border border-stone-100 bg-white p-7">
+            <h3 class="font-serif text-2xl text-stone-900">Slow Living & Well-being</h3>
+            <p class="mt-3 text-sm leading-relaxed text-stone-700">Mindful rituals, restorative treatments, and unhurried afternoons in nature.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="gallery" class="bg-stone-50 py-20 md:py-24">
+        <div class="mx-auto max-w-7xl px-5 md:px-8">
+          <p class="text-xs uppercase tracking-[0.3em] text-stone-700">Gallery</p>
+          <h2 class="mt-4 font-serif text-3xl text-stone-900 md:text-5xl">Moments in soft light.</h2>
+          <div class="mt-10 grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
+            <img class="h-44 w-full rounded-xl object-cover md:h-56" src="https://images.unsplash.com/photo-1468824357306-a439d58ccb1c?auto=format&fit=crop&w=700&q=80" alt="Douro vineyard landscape" />
+            <img class="h-44 w-full rounded-xl object-cover md:h-56" src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=700&q=80" alt="Elegant bedroom interior" />
+            <img class="h-44 w-full rounded-xl object-cover md:h-56" src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=700&q=80" alt="River scenery in Portugal" />
+            <img class="h-44 w-full rounded-xl object-cover md:h-56" src="https://images.unsplash.com/photo-1535827841776-24afc1e255ac?auto=format&fit=crop&w=700&q=80" alt="Outdoor table with wine and sunset" />
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="mx-auto max-w-7xl px-5 py-20 md:px-8 md:py-24">
+        <div class="grid gap-10 rounded-3xl border border-stone-100 bg-white p-7 md:grid-cols-2 md:p-10">
+          <div>
+            <p class="text-xs uppercase tracking-[0.3em] text-stone-700">Contact</p>
+            <h2 class="mt-4 font-serif text-3xl text-stone-900 md:text-5xl">Plan your stay at Ryzeon Douro.</h2>
+            <div class="mt-6 space-y-2 text-sm text-stone-700">
+              <p class="font-medium text-stone-900">Ryzeon Portugal Lda</p>
+              <p>Porto, Portugal</p>
+              <p><a href="mailto:hello@ryzeon.pt" class="underline decoration-stone-300 underline-offset-4">hello@ryzeon.pt</a></p>
+            </div>
+          </div>
+
+          <form class="space-y-4" action="#" method="post">
+            <div>
+              <label for="name" class="mb-2 block text-sm text-stone-700">Name</label>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                class="w-full rounded-xl border border-stone-200 bg-stone-25 px-4 py-3 text-sm outline-none ring-sage-300 transition focus:ring"
+                placeholder="Your name"
+              />
+            </div>
+            <div>
+              <label for="email" class="mb-2 block text-sm text-stone-700">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                class="w-full rounded-xl border border-stone-200 bg-stone-25 px-4 py-3 text-sm outline-none ring-sage-300 transition focus:ring"
+                placeholder="you@example.com"
+              />
+            </div>
+            <div>
+              <label for="message" class="mb-2 block text-sm text-stone-700">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                class="w-full rounded-xl border border-stone-200 bg-stone-25 px-4 py-3 text-sm outline-none ring-sage-300 transition focus:ring"
+                placeholder="Tell us about your ideal escape"
+              ></textarea>
+            </div>
+            <button
+              type="submit"
+              class="rounded-full bg-sage-500 px-6 py-3 text-sm font-medium text-white transition hover:bg-sage-500/90"
+            >
+              Send Inquiry
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-stone-100 bg-stone-50">
+      <div class="mx-auto flex max-w-7xl flex-col gap-3 px-5 py-7 text-sm text-stone-700 md:flex-row md:items-center md:justify-between md:px-8">
+        <p>© <span id="year"></span> Ryzeon Portugal Lda</p>
+        <p>Refined stays in Douro Valley, Portugal.</p>
+      </div>
+    </footer>
+
+    <script>
+      const menuToggle = document.getElementById('menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+
+      menuToggle.addEventListener('click', () => {
+        const expanded = menuToggle.getAttribute('aria-expanded') === 'true';
+        menuToggle.setAttribute('aria-expanded', String(!expanded));
+        mobileMenu.classList.toggle('hidden');
+      });
+
+      mobileLinks.forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          menuToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
