@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-label="Douro Valley Sunrise">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2f453a"/>
+      <stop offset="100%" stop-color="#8da083"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1f342c" stop-opacity=".86"/>
+      <stop offset="100%" stop-color="#32493f" stop-opacity=".86"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="24"/></filter>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <ellipse cx="35%" cy="22%" rx="24%" ry="18%" fill="#f0e4cf" fill-opacity=".16" filter="url(#soft)"/>
+  <ellipse cx="76%" cy="30%" rx="30%" ry="22%" fill="#ffffff" fill-opacity=".08" filter="url(#soft)"/>
+  <g opacity=".82">
+    <path d="M0 670 C 307 605, 653 724, 960 659 C 1267 605, 1594 778, 1920 691 L 1920 1080 L 0 1080 Z" fill="url(#hill)"/>
+    <path d="M0 778 C 384 713, 845 842, 1344 756 C 1613 702, 1805 821, 1920 799 L 1920 1080 L 0 1080 Z" fill="#1b2d26" fill-opacity=".74"/>
+  </g>
+  <rect x="115" y="65" width="1690" height="950" fill="none" stroke="#eadfcf" stroke-opacity=".45"/>
+  <text x="154" y="950" fill="#d8b378" font-family="Inter,Segoe UI,sans-serif" font-size="30" letter-spacing="2">RYZEON DOURO</text>
+  <text x="154" y="1004" fill="#f5efe5" font-family="Georgia,serif" font-size="43">Douro Valley Sunrise</text>
+</svg>
